@@ -1,3 +1,3 @@
 For this project, I had to include some functionality that is not builtin to any current library or normal functionality of the components I used. There are a couple of things I did that I think meet this criteria.
 1. The user can enter coordinates and they will be given a continuously updated bearing to which they should head alongside their current heading. They will also be given the distance to the target in meters.
-2. If another device is connected to the SDA and SCL pins of the Arduino, it will be sent the current coordinates from the GPS receiver.
+2. If another device is connected to the SDA and SCL pins of the Arduino, it will be sent the current coordinates from the GPS receiver. This means this system can be used to augment others with precise location.
