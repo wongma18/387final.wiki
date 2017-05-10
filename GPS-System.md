@@ -23,4 +23,4 @@ This is the navigation mode. It displays the current heading above the target he
 This mode sends a string representing the current coordinates over the serial port to another Arduino. I was unable to work out how to get the other Arduino to translate this bitstream back into usable data but the mode still exists.
 
 ### Coordinate entry
-Since this is accessed by hitting a specific key on the keypad, I found that it was easier to have this function exist outside of this switch case I employed for most of the system. I elaborate on how I accomplished this in the [Added Value](https://github.com/wongma18/387final/wiki/GPS-System/Added-Value)Section.
+Since this is accessed by hitting a specific key on the keypad, I found that it was easier to have this function exist outside of this switch case I employed for most of the system. I elaborate on how I accomplished this in the [Added Value](https://github.com/wongma18/387final/wiki/Added-Value) Section.
