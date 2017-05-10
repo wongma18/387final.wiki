@@ -1,3 +1,11 @@
+## Overview of Added Value
 For this project, I had to include some functionality that is not builtin to any current library or normal functionality of the components I used. There are a couple of things I did that I think meet this criteria:
-1. The user can enter coordinates and they will be given a continuously updated bearing to which they should head alongside their current heading. They will also be given the distance to the target in meters.
-2. If another device is connected to the SDA and SCL pins of the Arduino, it will be sent the current coordinates from the GPS receiver. This means this system can be used to augment others with precise location.
+1. The user can enter coordinates and they will be given a continuously updated bearing to which they should head alongside their current heading. They will also be given the distance to the target in kilometers. 
+
+2. If another device is connected to the serial pins of the Arduino via its own serial pins, it will be sent the current coordinates from the GPS receiver. This means this system can be used to augment others with precise location.
+
+## Coordinate Entry
+Using the keypad to enter a signed double was one of the more difficult and time consuming problems I solved in making my system. The solution I ended up with seems to work pretty well. Pressing the # key on the keypad calls the coordinate entry functions. They are called enterLat() and enterLng() for latitude and longitude respectively. The only difference between them is that longitude requires one extra digit. The way these functions work is by calling a another function I made called getDigit() for the sign and then each digit of the coordinate. My getDigit() function uses a loop to stall the function until a key is pressed on the keypad. Once a key is pressed, it steps in to the next condition which is a switch case that switches on which key was pressed. For the sign, 0 is negative and 1 is positive. After the sign digit, the digit entered is just its value. The is an equation at the end of the enterLat() and enterLng() functions that makes a double from the entered digits and sign. This is just basic decimal math. The functions then return coordinates which are stored as the target coordinates in the system.
+
+## Serial Communication
+I was unable to get this functioning properly with another Arduino. I tried using a number of communication protocols and serial is actually my last attempt. I have the Arduino with the GPS sending a the coordinates, each of which is bordered by characters I am using as delimiters, but I was unable to work out how to get these converted back to doubles instead of just ASCII values.
