@@ -1,4 +1,5 @@
 ## Microcontrollers
+![](https://github.com/wongma18/387final/blob/master/Images/Arduino%20Mega.jpg)
 ATMega 2560 (Arduino Mega)
 
 ATMega 328p (Arduino Uno)
