@@ -1,8 +1,10 @@
 ## Microcontrollers
+### ATMega 2560 (Arduino Mega)
 ![](https://github.com/wongma18/387final/blob/master/Images/Arduino%20Mega.jpg)
-ATMega 2560 (Arduino Mega)
 
-ATMega 328p (Arduino Uno)
+### ATMega 328p (Arduino Uno)
+![](https://github.com/wongma18/387final/blob/master/Images/Arduino%20Uno.jpg)
+
 ## GPS
 USGlobalSat EM-506
 * Created by: USGlobalSat:
