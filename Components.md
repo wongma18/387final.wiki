@@ -6,6 +6,8 @@
 ![](https://github.com/wongma18/387final/blob/master/Images/Arduino%20Uno.jpg)
 
 ## GPS
+### GPS Receiver
+![](https://github.com/wongma18/387final/blob/master/Images/GPS.jpg)
 USGlobalSat EM-506
 * Created by: USGlobalSat:
 * Cost: $39.99
