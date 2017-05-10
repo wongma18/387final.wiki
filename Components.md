@@ -27,5 +27,5 @@ This GPS module has a precision of 2.5 horizontal meters. It's time-to-first-fix
 
 ### Breakout Board
 ![](https://github.com/wongma18/387final/blob/master/Images/GPSbreakout.jpg)
-Sparkfun GPS Breakout
-This is a simple breakout board with an SMD connecter. It is used to test the GPS receiver on a breadboard.
+* Sparkfun GPS Breakout BOB-11818 ROHS
+* This is a simple breakout board with an SMD connecter. It is used to test the GPS receiver on a breadboard.
