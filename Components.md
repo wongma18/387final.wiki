@@ -1,9 +1,11 @@
 ## Microcontrollers
-### ATMega 2560 (Arduino Mega)
+### ATMega 2560
 ![](https://github.com/wongma18/387final/blob/master/Images/Arduino%20Mega.jpg)
+Arduino Mega
 
-### ATMega 328p (Arduino Uno)
+### ATMega 328p
 ![](https://github.com/wongma18/387final/blob/master/Images/Arduino%20Uno.jpg)
+Arduino Uno
 
 ## GPS
 ### GPS Receiver
@@ -22,3 +24,8 @@ USGlobalSat EM-506
 * Rx/Tx on pins 2/3 of the rover Arduino and 7/8 of the Beacon
 
 This GPS module has a precision of 2.5 horizontal meters. It's time-to-first-fix is less than 35 seconds from a cold start and less than 1 second for a hot start. It is perfect for embedded system design since it is light, small, and efficient.
+
+### Breakout Board
+![](https://github.com/wongma18/387final/blob/master/Images/GPSbreakout.jpg)
+Sparkfun GPS Breakout
+This is a simple breakout board with an SMD connecter. It is used to test the GPS receiver on a breadboard.
