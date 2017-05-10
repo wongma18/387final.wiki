@@ -16,4 +16,4 @@ USGlobalSat EM-506
 * Pin 6:   Directive
 * Rx/Tx on pins 2/3 of the rover Arduino and 7/8 of the Beacon
 
-This GPS module has a precision of 2.5 horizontal meters. It's time-to-first-fix is less than 35 seconds from a cold start and less than 1 second for a hot start. There is a library we found for reading GPS in c++ that we featured in our design.
+This GPS module has a precision of 2.5 horizontal meters. It's time-to-first-fix is less than 35 seconds from a cold start and less than 1 second for a hot start. It is perfect for embedded system design since it is light, small, and efficient.
